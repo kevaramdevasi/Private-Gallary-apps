@@ -1,0 +1,6 @@
+{
+  "name": "MX Private Gallery",
+  "description": "Offline private vault application to hide and encrypt photos and videos with PIN, Password, Pattern, Biometric lock, albums, favorites, recycle bin, and media viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

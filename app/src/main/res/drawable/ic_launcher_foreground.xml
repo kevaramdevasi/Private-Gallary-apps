@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Secondary Overlapping Photo Frame (Back Layer) -->
+    <path
+        android:pathData="M38,26 H80 C83.3,26 86,28.7 86,32 V66 C86,69.3 83.3,72 80,72 H38 C34.7,72 32,69.3 32,66 V32 C32,28.7 34.7,26 38,26 Z"
+        android:fillColor="#2538BDF8"
+        android:strokeWidth="1.5"
+        android:strokeColor="#6038BDF8" />
+
+    <!-- Main Front Gallery Card -->
+    <path
+        android:pathData="M26,34 H68 C71.3,34 74,36.7 74,40 V74 C74,77.3 71.3,80 68,80 H26 C22.7,80 20,77.3 20,74 V40 C20,36.7 22.7,34 26,34 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="20"
+                android:startY="34"
+                android:endX="74"
+                android:endY="80"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1E293B" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Main Gallery Card Border -->
+    <path
+        android:pathData="M26,34 H68 C71.3,34 74,36.7 74,40 V74 C74,77.3 71.3,80 68,80 H26 C22.7,80 20,77.3 20,74 V40 C20,36.7 22.7,34 26,34 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Gallery Sun Motif -->
+    <path
+        android:pathData="M56,46 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#FF38BDF8" />
+
+    <!-- Gallery Mountain Landscape Motif (Back Peak) -->
+    <path
+        android:pathData="M44,74 L54,58 L68,74 Z"
+        android:fillColor="#8060A5FA" />
+
+    <!-- Gallery Mountain Landscape Motif (Front Peak) -->
+    <path
+        android:pathData="M22,74 L36,52 L52,74 Z"
+        android:fillColor="#FF3B82F6" />
+
+    <!-- Lock Shackle (Metallic Top Arch) -->
+    <path
+        android:pathData="M56,42 V33 C56,26.5 60.5,22 67,22 C73.5,22 78,26.5 78,33 V42"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Lock Body (Front Padlock Badge) -->
+    <path
+        android:pathData="M52,44 H82 C85.3,44 88,46.7 88,50 V76 C88,79.3 85.3,82 82,82 H52 C48.7,82 46,79.3 46,76 V50 C46,46.7 48.7,44 52,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="46"
+                android:startY="44"
+                android:endX="88"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF0F172A" />
+                <item android:offset="1.0" android:color="#FF1E293B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lock Body Outline -->
+    <path
+        android:pathData="M52,44 H82 C85.3,44 88,46.7 88,50 V76 C88,79.3 85.3,82 82,82 H52 C48.7,82 46,79.3 46,76 V50 C46,46.7 48.7,44 52,44 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Glowing Keyhole Inside Lock -->
+    <path
+        android:pathData="M67,56 C64.8,56 63,57.8 63,60 C63,61.4 63.7,62.7 64.8,63.4 L63.5,71 H70.5 L69.2,63.4 C70.3,62.7 71,61.4 71,60 C71,57.8 69.2,56 67,56 Z"
+        android:fillColor="#FF38BDF8" />
+
+</vector>
